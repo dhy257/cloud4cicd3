@@ -10,16 +10,13 @@ public class HelloController {
 
     @ResponseBody
     @GetMapping("/hi-cicd")
-
     public String  hi(){
-
         return  "hi  cicd docker !!!  ^^^ !!! 1215 ";
     }
 
+    @ResponseBody
     @GetMapping("/hi2")
-
     public String  hi2(){
-
         return  "hi dhy ";
     }
 }
